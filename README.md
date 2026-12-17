@@ -1,0 +1,83 @@
+# Технический и системный архитектор 1С
+
+<p>
+  <a href="https://infostart.ru/profile/271096/"><img src="https://img.shields.io/badge/%D0%98%D0%BD%D1%84%D0%BE%D1%81%D1%82%D0%B0%D1%80%D1%82-%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D0%B8-24292F?style=flat-square" alt="Статьи на Инфостарте"/></a>
+  <a href="https://www.linkedin.com/in/iaskeliainen/"><img src="https://img.shields.io/badge/LinkedIn-iaskeliainen-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://v8.1c.ru/tekhnologii/tekhnologii-krupnykh-vnedreniy/tsentry-korporativnoy-tekhnologicheskoy-podderzhki-tsktp/reyting-1c-ekspertov/"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B9%D1%82%D0%B8%D0%BD%D0%B3_1%D0%A1_%D0%A6%D0%9A%D0%A2%D0%9F-%D0%A2%D0%BE%D0%BF_10-B71C1C?style=flat-square" alt="Рейтинг 1С ЦКТП Топ-10"/></a>
+  <a href="https://uc1.1c.ru/account/summary/?token=587b7131beb5ae204a04244e533ac3ef"><img src="https://img.shields.io/badge/1%D0%A1-%D0%A1%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D1%8B-24292F?style=flat-square" alt="Сертификаты 1С"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AleChief/mcp1c-aya-bench">
+    <img src="assets/mcp-1c-bench.gif" width="820" alt="Бенчмарк 5 MCP-серверов для разработки 1С — mcp1c-aya-bench"/>
+  </a>
+</p>
+
+Меня зовут Алексей Яскеляйнен. В 1С более 20 лет — проектирую архитектуру и высоконагруженные обмены данными, решаю сложные задачи производительности и внедряю прикладные ИИ/LLM-решения в экосистему 1С.
+
+- **Техническая и системная архитектура 1С:** корпоративные решения (`1С:ERP`, `УХ`, `КА`, `ЗУП`, `ДО`, `1С:MDM`), сквозные контуры до `4 500` АРМ в одном юрлице с масштабированием на группу (номинант «1С:Проект года»), аудит кастомизаций (`420+` модулей) и Git-контуры релизов.
+- **Обмены данными (1С и смежные системы):** шины и брокеры (`1С:Шина`, `Kafka + protobuf` на сотнях млн заказов, `RabbitMQ`, `Datareon` и `IBM WebSphere ESB`), потоковые интеграции с `SAP`, прямые SQL-обмены на `MS SQL` (ускорение в сотни раз), `REST / OData / SOAP`.
+- **1С:Эксперт по тех. вопросам (топ-10 рейтинга ЦКТП):** кластеры `10 000+` пользователей (в т.ч. `1С:Документооборот`), нагрузочное тестирование (APDEX `0,5 → 0,95`), оптимизация `MS SQL` и `PostgreSQL` (ТЖ, ЖР, КИП), урезанные копии прод-БД («крошки»: `10+ ТБ → 30–50 ГБ` и `1,5 ТБ → 10–30 ГБ` с сохранением полных цепочек по основным процессам).
+- **Прикладные навыки ИИ / LLM в 1С:** сквозной конвейер разработки 1С с ИИ-агентами и quality gates (релизные хотфиксы ↓ в `3` раза, полный цикл с доработками ↑ в `1,5–2` раза), промышленные учётные агенты (экономия токенов `2–3×`), MCP и evals.
+
+```mermaid
+flowchart LR
+    ROOT["Алексей Яскеляйнен · 20+ лет в 1С"] --> A["1. Архитектура 1С"]
+    ROOT --> B["2. Обмены и интеграции"]
+    ROOT --> C["2. Экспертиза и HighLoad"]
+    ROOT --> D["3. Прикладной ИИ / LLM"]
+
+    A --> A1["1С:ERP · MDM · ДО · 4 500+ АРМ"]
+    B --> B1["ESB: 1С:Шина · Datareon; Kafka · RabbitMQ · T-SQL"]
+    C --> C1["Топ-10 ЦКТП · 10 000+ польз. · MS SQL / PG"]
+    D --> D1["Агенты 1С · MCP · Evals · Quality Gates"]
+```
+
+## Разработки и Open Source
+
+- **[QueryToSQLTransformer](https://github.com/AleChief/QueryToSQLTransformer)** — транслятор запросов 1С в нативный T-SQL `MS SQL Server` ([статья](https://infostart.ru/public/2855868/))
+- **[mcp1c-aya-bench](https://github.com/AleChief/mcp1c-aya-bench)** — открытый бенчмарк 5 MCP-серверов для разработки 1С с детерминированной проверкой ([статья](https://infostart.ru/public/2875527/))
+- **[agent-aya](https://github.com/AleChief/agent-aya)** — ИИ-помощник бухгалтера для `1С:БП 3.0` с уровнями Gartner, `human-in-the-loop` и откатом по квитанции ([часть 1](https://infostart.ru/public/2853281/), [часть 2](https://infostart.ru/public/2858221/))
+- **[VA-Tests-ERP25](https://github.com/AleChief/VA-Tests-ERP25)** и **[VA-Tests-ERPUH33](https://github.com/AleChief/VA-Tests-ERPUH33)** — сценарии автотестов Vanessa Automation (`Gherkin`, RU/EN)
+- **Вклад в Open Source (`150+` PR и issue, ~50% — английские конфигурации, ~35% — производительность):** `#2` соавтор в [feenlace/mcp-1c](https://github.com/feenlace/mcp-1c) ([PR](https://github.com/feenlace/mcp-1c/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged)) и [Regsorm/code-index-mcp](https://github.com/Regsorm/code-index-mcp) ([PR](https://github.com/Regsorm/code-index-mcp/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged)), `#3` в [DitriXNew/EDT-MCP](https://github.com/DitriXNew/EDT-MCP) ([PR](https://github.com/DitriXNew/EDT-MCP/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged))
+
+## Над чем работаю сейчас
+
+- **Развитие MCP-серверов для разработки на 1С:** строю общую систему детерминированного тестирования на базе собственного бенчмарка [mcp1c-aya-bench](https://github.com/AleChief/mcp1c-aya-bench) и проверяю на ней самые популярные MCP-серверы — найденные проблемы и узкие места возвращаю в проекты в виде PR и issue.
+- **ИИ-агенты для учёта в 1С:** участвую в развитии двух внутренних учётных ИИ-агентов и развиваю собственный открытый проект [agent-aya](https://github.com/AleChief/agent-aya) для `1С:БП 3.0`.
+
+> [!NOTE]
+> Основная коммерческая разработка (HighLoad-интеграции `1С:ERP` + `Kafka`, урезанные копии прод-БД до `10+ ТБ`, промышленные ИИ-агенты и стенды приёмки MR) закрыта NDA и ведётся в корпоративном GitLab и под корпоративными учётными записями.
+
+Пишу технические статьи на [Инфостарте](https://infostart.ru/profile/271096/) (включая [динамический RLS в ЗУП КОРП для холдинга > 15 000 сотрудников](https://infostart.ru/public/2608388/)), вхожу в [топ-10 рейтинга 1С:Экспертов ЦКТП](https://v8.1c.ru/tekhnologii/tekhnologii-krupnykh-vnedreniy/tsentry-korporativnoy-tekhnologicheskoy-podderzhki-tsktp/reyting-1c-ekspertov/), номинант [«1С:Проект года»](https://eawards.1c.ru/projects/proekt-raschet-sebestoimosti-v-razreze-dogovorov-proektov-servisov--58162/). Нахожусь в Нови-Саде, Сербия (`МСК−2`, удалённо).
+
+---
+
+## Демо проектов и Open Source вклада
+
+<p align="center">
+  <a href="https://github.com/AleChief">
+    <img src="profile-summary-card-output/github_dark/3-stats.svg" width="405" alt="GitHub Stats AleChief"/>
+  </a>
+  <a href="https://github.com/AleChief">
+    <img src="profile-summary-card-output/github_dark/2-most-commit-language.svg" width="405" alt="Top Languages in Commits AleChief"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AleChief/QueryToSQLTransformer">
+    <img src="assets/query-to-sql.gif" width="405" alt="QueryToSQLTransformer — транслятор запросов 1С в MS SQL T-SQL"/>
+  </a>
+  <a href="https://github.com/AleChief/agent-aya">
+    <img src="assets/agent-aya.gif" width="405" alt="Agent aYa — ИИ-помощник бухгалтера 1С:БП 3.0"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/feenlace/mcp-1c/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged">
+    <img src="assets/contrib-feenlace.gif" width="405" alt="Вклад AleChief в feenlace/mcp-1c — #2 соавтор"/>
+  </a>
+  <a href="https://github.com/Regsorm/code-index-mcp/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged">
+    <img src="assets/contrib-regsorm.gif" width="405" alt="Вклад AleChief в Regsorm/code-index-mcp — #2 соавтор"/>
+  </a>
+</p>
