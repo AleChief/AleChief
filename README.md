@@ -16,7 +16,7 @@
 Меня зовут Алексей Яскеляйнен. В 1С более 20 лет — проектирую архитектуру и высоконагруженные обмены данными, решаю сложные задачи производительности и внедряю прикладные ИИ/LLM-решения в экосистему 1С.
 
 - **Техническая и системная архитектура 1С:** корпоративные решения (`1С:ERP`, `УХ`, `КА`, `ЗУП`, `ДО`, `1С:MDM`), сквозные контуры до `4 500` АРМ в одном юрлице с масштабированием на группу (номинант «1С:Проект года»), аудит кастомизаций (`420+` модулей) и Git-контуры релизов.
-- **Обмены данными (1С и смежные системы):** шины и брокеры (`1С:Шина`, `Kafka + protobuf` на сотнях млн заказов, `RabbitMQ`, `Datareon` и `IBM WebSphere ESB`), потоковые интеграции с `SAP`, прямые SQL-обмены на `MS SQL` (ускорение в сотни раз), `REST / OData / SOAP`.
+- **Обмены данными (1С и смежные системы):** шины и брокеры (`1С:Шина`, `Kafka` + [protobuf-декодер](https://infostart.ru/public/2861023/) на сотнях млн заказов, `RabbitMQ`, `Datareon` и `IBM WebSphere ESB`), потоковые интеграции с `SAP`, прямые SQL-обмены на `MS SQL` (ускорение в сотни раз), `REST / OData / SOAP`.
 - **1С:Эксперт по тех. вопросам (топ-10 рейтинга ЦКТП):** кластеры `10 000+` пользователей (в т.ч. `1С:Документооборот`), нагрузочное тестирование (APDEX `0,5 → 0,95`), оптимизация `MS SQL` и `PostgreSQL` (ТЖ, ЖР, КИП), урезанные копии прод-БД («крошки»: `10+ ТБ → 30–50 ГБ` и `1,5 ТБ → 10–30 ГБ` с сохранением полных цепочек по основным процессам).
 - **Прикладные навыки ИИ / LLM в 1С:** сквозной конвейер разработки 1С с ИИ-агентами и quality gates (релизные хотфиксы ↓ в `3` раза, полный цикл с доработками ↑ в `1,5–2` раза), промышленные учётные агенты (экономия токенов `2–3×`), MCP и evals.
 
@@ -40,7 +40,7 @@ flowchart TD
 - **[mcp1c-aya-bench](https://github.com/AleChief/mcp1c-aya-bench)** — открытый бенчмарк 5 MCP-серверов для разработки 1С с детерминированной проверкой ([статья](https://infostart.ru/public/2875527/))
 - **[agent-aya](https://github.com/AleChief/agent-aya)** — ИИ-помощник бухгалтера для `1С:БП 3.0` с уровнями Gartner, `human-in-the-loop` и откатом по квитанции ([часть 1](https://infostart.ru/public/2853281/), [часть 2](https://infostart.ru/public/2858221/))
 - **[VA-Tests-ERP25](https://github.com/AleChief/VA-Tests-ERP25)** и **[VA-Tests-ERPUH33](https://github.com/AleChief/VA-Tests-ERPUH33)** — сценарии автотестов Vanessa Automation (`Gherkin`, RU/EN)
-- **Вклад в Open Source (`150+` PR и issue, ~50% — английские конфигурации, ~35% — производительность):** `#2` соавтор в [feenlace/mcp-1c](https://github.com/feenlace/mcp-1c) ([PR](https://github.com/feenlace/mcp-1c/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged)) и [Regsorm/code-index-mcp](https://github.com/Regsorm/code-index-mcp) ([PR](https://github.com/Regsorm/code-index-mcp/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged)), `#3` в [DitriXNew/EDT-MCP](https://github.com/DitriXNew/EDT-MCP) ([PR](https://github.com/DitriXNew/EDT-MCP/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged))
+- **Вклад в Open Source (`200+` PR и issue, ~50% — английские конфигурации, ~35% — производительность):** `#2` соавтор в [feenlace/mcp-1c](https://github.com/feenlace/mcp-1c) ([PR](https://github.com/feenlace/mcp-1c/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged)) и [Regsorm/code-index-mcp](https://github.com/Regsorm/code-index-mcp) ([PR](https://github.com/Regsorm/code-index-mcp/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged)), `#3` в [DitriXNew/EDT-MCP](https://github.com/DitriXNew/EDT-MCP) ([PR](https://github.com/DitriXNew/EDT-MCP/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged))
 
 ## Над чем работаю сейчас
 
