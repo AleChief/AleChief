@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/AleChief/mcp1c-aya-bench">
-    <img src="assets/mcp-1c-bench.gif" width="820" alt="Бенчмарк 5 MCP-серверов для разработки 1С — mcp1c-aya-bench"/>
+    <img src="assets/mcp-1c-bench.gif" width="820" alt="Бенчмарк 5 MCP-серверов для разработки 1С v0.2 (1C:ERP WE EN) — mcp1c-aya-bench"/>
   </a>
 </p>
 
@@ -37,10 +37,10 @@ flowchart TD
 ## Разработки и Open Source
 
 - **[QueryToSQLTransformer](https://github.com/AleChief/QueryToSQLTransformer)** — транслятор запросов 1С в нативный T-SQL `MS SQL Server` ([статья](https://infostart.ru/public/2855868/))
-- **[mcp1c-aya-bench](https://github.com/AleChief/mcp1c-aya-bench)** — открытый бенчмарк 5 MCP-серверов для разработки 1С с детерминированной проверкой ([статья](https://infostart.ru/public/2875527/))
+- **[mcp1c-aya-bench](https://github.com/AleChief/mcp1c-aya-bench)** — открытый бенчмарк 5 MCP-серверов для разработки 1С (v0.2: `1С:БП 3.0` и `1C:ERP WE EN`, прямая проверка ответов MCP и агента; [статья](https://infostart.ru/public/2875527/))
 - **[agent-aya](https://github.com/AleChief/agent-aya)** — ИИ-помощник бухгалтера для `1С:БП 3.0` с уровнями Gartner, `human-in-the-loop` и откатом по квитанции ([часть 1](https://infostart.ru/public/2853281/), [часть 2](https://infostart.ru/public/2858221/))
 - **[VA-Tests-ERP25](https://github.com/AleChief/VA-Tests-ERP25)** и **[VA-Tests-ERPUH33](https://github.com/AleChief/VA-Tests-ERPUH33)** — сценарии автотестов Vanessa Automation (`Gherkin`, RU/EN)
-- **Вклад в Open Source (`200+` PR и issue, ~50% — английские конфигурации, ~35% — производительность):** `#2` соавтор в [feenlace/mcp-1c](https://github.com/feenlace/mcp-1c) ([PR](https://github.com/feenlace/mcp-1c/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged)) и [Regsorm/code-index-mcp](https://github.com/Regsorm/code-index-mcp) ([PR](https://github.com/Regsorm/code-index-mcp/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged)), `#3` в [DitriXNew/EDT-MCP](https://github.com/DitriXNew/EDT-MCP) ([PR](https://github.com/DitriXNew/EDT-MCP/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged))
+- **Вклад в Open Source (`250+` внешних PR и issue: `91` PR / `57` merged + `168` issue; ~50% — английские конфигурации, ~35% — производительность):** `#2` соавтор в [feenlace/mcp-1c](https://github.com/feenlace/mcp-1c) ([PR](https://github.com/feenlace/mcp-1c/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged)) и [Regsorm/code-index-mcp](https://github.com/Regsorm/code-index-mcp) ([PR](https://github.com/Regsorm/code-index-mcp/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged)), `#3` в [DitriXNew/EDT-MCP](https://github.com/DitriXNew/EDT-MCP) ([PR](https://github.com/DitriXNew/EDT-MCP/pulls?q=is%3Apr+author%3AAleChief+is%3Amerged))
 
 ## Над чем работаю сейчас
 
