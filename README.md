@@ -58,10 +58,10 @@ flowchart TD
 
 <p align="center">
   <a href="https://github.com/AleChief">
-    <img src="profile-summary-card-output/github_dark/3-stats.svg" width="405" alt="GitHub Stats AleChief"/>
+    <img src="profile-summary-card-output/github_dark/3-stats.svg" width="405" align="middle" alt="GitHub Stats AleChief"/>
   </a>
-  <a href="https://github.com/AleChief">
-    <img src="profile-summary-card-output/github_dark/2-most-commit-language.svg" width="405" alt="Top Languages in Commits AleChief"/>
+  <a href="https://gitranks.com/profile/AleChief">
+    <img src="https://gitranks.com/badge/user/AleChief/profile-card.svg?scheme=night" width="405" align="middle" alt="GitRanks AleChief"/>
   </a>
 </p>
 
