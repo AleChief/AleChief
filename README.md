@@ -22,7 +22,7 @@
 
 ```mermaid
 flowchart TD
-    ROOT["Алексей Яскеляйнен · 20+ лет в 1С · 1 000+ PR/issue"]
+    ROOT["Алексей Яскеляйнен · 20+ лет в 1С · 1 070+ PR/issue"]
     ROOT --> A["1. Тех. архитектура и процессы"]
     ROOT --> B["2. Обмены и HighLoad-интеграции"]
     ROOT --> C["3. 1С:Эксперт и СУБД"]
@@ -33,33 +33,35 @@ flowchart TD
     B --> B1["1С:Шина · Kafka + Protobuf<br/>RabbitMQ · Datareon · SAP<br/>Прямой T-SQL · REST/OData"]
     C --> C1["Топ-10 ЦКТП · 10 000+ польз.<br/>APDEX 0,5 → 0,95 · ТЖ / КИП<br/>MS SQL / PostgreSQL · Крошки БД"]
     D --> D1["ИИ-конвейер 1С (хотфиксы ↓3×)<br/>Бенчмарк 6 MCP · Evals<br/>CI-сканер релизов MAGIQ"]
-    E --> E1["1 000+ PR/issue (Rust/Go/Java/TS)<br/>3D-поход по Непалу (25 маршр.)<br/>Three.js · WebGL 2 · Python GIS"]
+    E --> E1["1 070+ PR/issue (Rust/Go/Java/TS)<br/>3D-поход по Непалу (25 маршр.)<br/>Three.js · WebGL 2 · Python GIS"]
 ```
 
 ## Разработки и Open Source
 
 - **[QueryToSQLTransformer](https://github.com/AleChief/QueryToSQLTransformer)** (`17 ★`) — транслятор запросов 1С в нативный T-SQL `MS SQL Server` ([статья](https://infostart.ru/public/2855868/))
-- **[mcp1c-aya-bench](https://github.com/AleChief/mcp1c-aya-bench)** (`8 ★`) — открытый бенчмарк MCP-серверов для разработки 1С (`1С:БП 3.0`, `1C:ERP WE EN`, прямая проверка ответов MCP и агента; статьи [2875527](https://infostart.ru/public/2875527/), [2882039](https://infostart.ru/public/2882039/)) и [шуточная олимпиада MCP](https://github.com/AleChief/mcp1c-aya-bench/tree/main/docs/olympiad): три задачи, семь участников ([статья](https://infostart.ru/public/2883716/))
-- **`MAGIQ` (релизный сканер MCP и карта ошибок)** — перенос практик промышленного контроля качества в Open Source (сверка всех инструментов собранного сервера с эталоном и прошлым выпуском в CI): встроен в [feenlace/mcp-1c#160](https://github.com/feenlace/mcp-1c/pull/160) и [itrous/bsl-analyzer#1261](https://github.com/itrous/bsl-analyzer/pull/1261), тестируется в [Regsorm/code-index-mcp#215](https://github.com/Regsorm/code-index-mcp/pull/215), готовится к передаче в [DitriXNew/EDT-MCP#1635](https://github.com/DitriXNew/EDT-MCP/pull/1635); отдельный репозиторий готовится к открытию
+- **[mcp1c-aya-bench](https://github.com/AleChief/mcp1c-aya-bench)** (`11 ★`) — открытый бенчмарк MCP-серверов для разработки 1С (`1С:БП 3.0`, `1C:ERP WE EN`, прямая проверка ответов MCP и агента; статьи [2875527](https://infostart.ru/public/2875527/), [2882039](https://infostart.ru/public/2882039/), [2891025](https://infostart.ru/1c/articles/2891025/)) и [шуточная олимпиада MCP](https://github.com/AleChief/mcp1c-aya-bench/tree/main/docs/olympiad): три задачи, семь участников ([статья](https://infostart.ru/public/2883716/))
+- **`MAGIQ` (релизный сканер MCP и карта ошибок)** — перенос практик промышленного контроля качества в Open Source (сверка всех инструментов собранного сервера с эталоном и прошлым выпуском в CI, [статья](https://infostart.ru/1c/articles/2893247/): на `code-index-mcp` доля сбоев упала с `13,4%` до `0,3%` за два релиза): встроен в CI [feenlace/mcp-1c#160](https://github.com/feenlace/mcp-1c/pull/160) и [itrous/bsl-analyzer#1261](https://github.com/itrous/bsl-analyzer/pull/1261), используется автором в [Regsorm/code-index-mcp#215](https://github.com/Regsorm/code-index-mcp/pull/215), открыт PR в [DitriXNew/EDT-MCP#1635](https://github.com/DitriXNew/EDT-MCP/pull/1635); отдельный репозиторий готовится к открытию
 - **3D-игра-поход по Непалу (в разработке, [бета в браузере](https://34-159-162-34.sslip.io/nepal-5e4bcae111/))** — `25` маршрутов, включая «Великую гималайскую тропу» (`1 270` км), реальный рельеф и спутниковые данные (`JavaScript ES Modules`, `Three.js`, `WebGL 2`, `Web Workers`, `Web Audio`, `Node.js`, `Playwright`, `Python`, `Copernicus GLO-30 DEM`, `Sentinel-2`, `OpenStreetMap`, `ESA WorldCover`); исходники будут открыты позже
 - **[agent-aya](https://github.com/AleChief/agent-aya)** (`7 ★`) — ИИ-помощник бухгалтера для `1С:БП 3.0` с уровнями Gartner, `human-in-the-loop` и откатом по квитанции ([часть 1](https://infostart.ru/public/2853281/), [часть 2](https://infostart.ru/public/2858221/))
 - **[VA-Tests-ERP25](https://github.com/AleChief/VA-Tests-ERP25)** и **[VA-Tests-ERPUH33](https://github.com/AleChief/VA-Tests-ERPUH33)** — сценарии автотестов Vanessa Automation (`Gherkin`, RU/EN)
-- **Вклад в Open Source (`1 000+` внешних PR и issue: `354` PR + `649` issue; основной фокус — английские конфигурации, производительность и CI-контроль качества):**
+- **Вклад в Open Source (`1 070+` внешних PR и issue: `401` PR + `671` issue; основной фокус — английские конфигурации, производительность и CI-контроль качества):**
   - [yellow-hammer/vscode-1c-platform-tools](https://github.com/yellow-hammer/vscode-1c-platform-tools) (`TypeScript`): `62` PR · `133` issue ([PR](https://github.com/yellow-hammer/vscode-1c-platform-tools/pulls?q=is%3Apr+author%3AAleChief))
-  - [Regsorm/code-index-mcp](https://github.com/Regsorm/code-index-mcp) (`Rust`): `#2` соавтор, `68` PR · `111` issue ([PR](https://github.com/Regsorm/code-index-mcp/pulls?q=is%3Apr+author%3AAleChief))
-  - [DitriXNew/EDT-MCP](https://github.com/DitriXNew/EDT-MCP) (`Java`): `#3` соавтор, `58` PR · `117` issue ([PR](https://github.com/DitriXNew/EDT-MCP/pulls?q=is%3Apr+author%3AAleChief))
-  - [itrous/bsl-analyzer](https://github.com/itrous/bsl-analyzer) (`Rust`): `65` PR · `96` issue ([PR](https://github.com/itrous/bsl-analyzer/pulls?q=is%3Apr+author%3AAleChief))
+  - [DitriXNew/EDT-MCP](https://github.com/DitriXNew/EDT-MCP) (`Java`): `#3` соавтор, `66` PR · `126` issue ([PR](https://github.com/DitriXNew/EDT-MCP/pulls?q=is%3Apr+author%3AAleChief))
+  - [itrous/bsl-analyzer](https://github.com/itrous/bsl-analyzer) (`Rust`): `86` PR · `98` issue ([PR](https://github.com/itrous/bsl-analyzer/pulls?q=is%3Apr+author%3AAleChief))
+  - [Regsorm/code-index-mcp](https://github.com/Regsorm/code-index-mcp) (`Rust`): `#2` соавтор, `69` PR · `111` issue ([PR](https://github.com/Regsorm/code-index-mcp/pulls?q=is%3Apr+author%3AAleChief))
   - [feenlace/mcp-1c](https://github.com/feenlace/mcp-1c) (`Go`): `#2` соавтор, `54` PR · `63` issue ([PR](https://github.com/feenlace/mcp-1c/pulls?q=is%3Apr+author%3AAleChief))
 
-## Над чем работаю сейчас
+## Свежие публикации и над чем работаю сейчас
 
-- **Новый замер `6` MCP-серверов (`mcp1c-aya-bench v0.4`) и статья о карте ошибок (`MAGIQ`):** сравнение на `1С:БП 3.0` с расширением (`55` операций, `181 + 649` вопросов + внешние `.epf/.erf`), а также внедрение релизного сканера `MAGIQ` в новые Open Source MCP-проекты.
+- **Вышли две статьи:** прямой замер `6` MCP-серверов без агента ([2891025](https://infostart.ru/1c/articles/2891025/), `1С:БП 3.0` с расширением, `55` операций, `181 + 649` вопросов + `.epf/.erf`) и разбор карты ошибок в CI `MAGIQ` ([2893247](https://infostart.ru/1c/articles/2893247/), снижение сбоев с `13,4%` до `0,3%` за два релиза).
 
 <p align="center">
-  <img src="assets/mcp-1c-teaser-v04.gif" width="820" alt="Скоро: замер 6 MCP-серверов для 1С (1С:БП 3.0 + расширение, 55 операций × 6 MCP, 181 + 649 вопросов)"/>
+  <a href="https://infostart.ru/1c/articles/2891025/">
+    <img src="assets/mcp-1c-teaser-v04.gif" width="820" alt="Вышло: замер 6 MCP-серверов для 1С (1С:БП 3.0 + расширение, 55 операций × 6 MCP, 181 + 649 вопросов)"/>
+  </a>
 </p>
 
-- **3D-игра по Непалу и ИИ-агенты для учёта:** доработка `25` маршрутов (включая «Великую гималайскую тропу» `1 270` км) и подготовка к открытию исходников; развитие внутренних учётных ИИ-агентов и открытого [agent-aya](https://github.com/AleChief/agent-aya) для `1С:БП 3.0`.
+- **Сейчас в работе:** расширение сканера `MAGIQ` на новые Open Source MCP-проекты и подготовка его репозитория к открытию; доработка `25` маршрутов 3D-игры по Непалу (включая «Великую гималайскую тропу» `1 270` км) и подготовка к открытию исходников; развитие внутренних учётных ИИ-агентов и открытого [agent-aya](https://github.com/AleChief/agent-aya) для `1С:БП 3.0`.
 
 > [!NOTE]
 > Основная коммерческая разработка (HighLoad-интеграции `1С:ERP` + `Kafka`, урезанные копии прод-БД до `10+ ТБ`, промышленные ИИ-агенты и стенды приёмки MR) закрыта NDA и ведётся в корпоративном GitLab и под корпоративными учётными записями.
@@ -84,15 +86,15 @@ flowchart TD
     <img src="assets/query-to-sql.gif" width="405" alt="QueryToSQLTransformer — транслятор запросов 1С в MS SQL T-SQL (17 stars)"/>
   </a>
   <a href="https://github.com/AleChief/mcp1c-aya-bench">
-    <img src="assets/mcp1c-aya-bench.gif" width="405" alt="mcp1c-aya-bench — бенчмарк 6 MCP-серверов для 1С (8 stars)"/>
+    <img src="assets/mcp1c-aya-bench.gif" width="405" alt="mcp1c-aya-bench — бенчмарк 6 MCP-серверов для 1С (11 stars)"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/DitriXNew/EDT-MCP/pulls?q=is%3Apr+author%3AAleChief">
-    <img src="assets/contrib-edt-mcp.gif" width="405" alt="Вклад AleChief в DitriXNew/EDT-MCP — #3 соавтор (58 PR, 117 issue)"/>
+    <img src="assets/contrib-edt-mcp.gif" width="405" alt="Вклад AleChief в DitriXNew/EDT-MCP — #3 соавтор (66 PR, 126 issue)"/>
   </a>
   <a href="https://github.com/Regsorm/code-index-mcp/pulls?q=is%3Apr+author%3AAleChief">
-    <img src="assets/contrib-regsorm.gif" width="405" alt="Вклад AleChief в Regsorm/code-index-mcp — #2 соавтор (68 PR, 111 issue)"/>
+    <img src="assets/contrib-regsorm.gif" width="405" alt="Вклад AleChief в Regsorm/code-index-mcp — #2 соавтор (69 PR, 111 issue)"/>
   </a>
 </p>
