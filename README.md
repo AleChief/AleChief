@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://34-159-162-34.sslip.io/nepal-5e4bcae111/">
-    <img src="assets/nepal-trek-hero.gif" width="820" alt="Nepal 3D Trekking Simulator (browser beta): 24 trails, 41 maps, Great Himalayan Trail (1,289 km), 19 languages"/>
+    <img src="assets/nepal-trek-hero.gif" width="820" alt="3D Trekking Simulator: Nepal & Serbia (browser beta) — 80 trails, 96 maps, Great Himalayan Trail (1,289 km), 19 languages"/>
   </a>
 </p>
 
@@ -40,7 +40,7 @@ My name is **Aleksei Iaskeliainen**. With 20+ years in `1C:Enterprise`, I design
 
 - **`MAGIQ` (MCP Release Quality Scanner & Contract Testing)** — automated contract testing, golden fixtures, and version-diff verification methodology for MCP servers ([article (RU)](https://infostart.ru/1c/articles/2893247/)); standalone repository preparing for open-source release.
 - **[mcp1c-aya-bench](https://github.com/AleChief/mcp1c-aya-bench)** (`11 ★`) — open benchmark suite for 1C MCP servers (`1C:BP 3.0`, `1C:ERP WE EN`, direct tool & agent evaluation; articles (RU): [2875527](https://infostart.ru/public/2875527/), [2882039](https://infostart.ru/public/2882039/), [2891025](https://infostart.ru/1c/articles/2891025/)) and [MCP Olympiad](https://github.com/AleChief/mcp1c-aya-bench/tree/main/docs/olympiad): 3 tasks, 7 participants ([article (RU)](https://infostart.ru/public/2883716/)).
-- **Nepal 3D Trekking Simulator (in development, [live browser beta](https://34-159-162-34.sslip.io/nepal-5e4bcae111/))** — `24` trails & `41` maps including the full Great Himalayan Trail (`17` stages, `1,289 km`, `115` trekking days), `19` UI languages (`6` full translations), real elevation & satellite GIS data (`JavaScript ES Modules`, `Three.js`, `WebGL 2`, `Web Workers`, `Web Audio`, `Web Bluetooth`, `Gamepad API`, `Node.js`, `Playwright`, `Python`, `Copernicus GLO-30 DEM`, `Sentinel-2`, `OpenStreetMap`, `ESA WorldCover`); open-source release planned.
+- **3D Trekking Simulator: Nepal & Serbia (in development, [live browser beta](https://34-159-162-34.sslip.io/nepal-5e4bcae111/))** — `80` trails (`96` maps) across **Nepal** (`24` classic treks + full Great Himalayan Trail: `17` stages, `1,289 km`, `115` trekking days) and **Serbia** (`55` trails across `7` regions, `1,609 km` — Stara Planina, Tara, Fruška Gora, Kopaonik, Rtanj, Uvac, Đerdap), `19` UI languages (`6` full translations), real elevation & satellite GIS data (`JavaScript ES Modules`, `Three.js`, `WebGL 2`, `Web Workers`, `Web Audio`, `Web Bluetooth`, `Gamepad API`, `Node.js`, `Playwright`, `Python`, `Copernicus GLO-30 DEM`, `Sentinel-2`, `OpenStreetMap`, `ESA WorldCover`); open-source release planned.
 - **[QueryToSQLTransformer](https://github.com/AleChief/QueryToSQLTransformer)** (`17 ★`) — 1C query language to native `MS SQL Server` T-SQL translator ([article (RU)](https://infostart.ru/public/2855868/)).
 - **[agent-aya](https://github.com/AleChief/agent-aya)** (`7 ★`) — AI accounting assistant for `1C:Accounting 3.0` with Gartner autonomy levels, human-in-the-loop approval, and receipt-based rollback ([part 1 (RU)](https://infostart.ru/public/2853281/), [part 2 (RU)](https://infostart.ru/public/2858221/)).
 - **[VA-Tests-ERP25](https://github.com/AleChief/VA-Tests-ERP25)** & **[VA-Tests-ERPUH33](https://github.com/AleChief/VA-Tests-ERPUH33)** — Vanessa Automation E2E test scenarios (`Gherkin`, RU/EN).
