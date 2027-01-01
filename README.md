@@ -56,7 +56,7 @@ I publish technical articles on [Infostart (RU)](https://infostart.ru/profile/27
 
 <p align="center">
   <a href="https://github.com/AleChief">
-    <img src="profile-summary-card-output/github_dark/3-stats.svg" width="405" align="middle" alt="GitHub Stats AleChief"/>
+    <img src="https://github-stats-extended.vercel.app/api?username=AleChief&amp;hide_title=true&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dark" width="405" align="middle" alt="GitHub Stats AleChief"/>
   </a>
   <a href="https://gitranks.com/profile/AleChief">
     <img src="https://gitranks.com/badge/user/AleChief/profile-card.svg?scheme=night" width="405" align="middle" alt="GitRanks AleChief"/>
