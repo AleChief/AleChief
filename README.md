@@ -34,12 +34,12 @@ Sorted by GitHub stars:
 
 | Repository | Stars | Stack | Accepted Contributions |
 |---|---|---|---|
-| **[vladimir-kharin/1c_mcp](https://github.com/vladimir-kharin/1c_mcp)** | `630 ★` | 1C / Python | `9` merged PRs (`10` PRs · `13` issues) · [PRs](https://github.com/vladimir-kharin/1c_mcp/pulls?q=is%3Apr+author%3AAleChief) |
+| **[vladimir-kharin/1c_mcp](https://github.com/vladimir-kharin/1c_mcp)** | `630 ★` | 1C / Python | `#2` contributor · `9` merged PRs (`10` PRs · `13` issues) · [PRs](https://github.com/vladimir-kharin/1c_mcp/pulls?q=is%3Apr+author%3AAleChief) |
 | **[DitriXNew/EDT-MCP](https://github.com/DitriXNew/EDT-MCP)** | `380 ★` | Java | `#3` contributor · `65` merged PRs (`72` PRs · `135` issues) · [PRs](https://github.com/DitriXNew/EDT-MCP/pulls?q=is%3Apr+author%3AAleChief) |
 | **[IngvarConsulting/unica](https://github.com/IngvarConsulting/unica)** | `312 ★` | Rust | `9` merged PRs (`19` PRs · `49` issues) · [PRs](https://github.com/IngvarConsulting/unica/pulls?q=is%3Apr+author%3AAleChief) |
-| **[feenlace/mcp-1c](https://github.com/feenlace/mcp-1c)** | `292 ★` | Go | `#2` contributor · `53` merged PRs (`56` PRs · `63` issues) · [PRs](https://github.com/feenlace/mcp-1c/pulls?q=is%3Apr+author%3AAleChief) |
+| **[feenlace/mcp-1c](https://github.com/feenlace/mcp-1c)** | `292 ★` | Go | `#1` contributor · `53` merged PRs (`56` PRs · `63` issues) · [PRs](https://github.com/feenlace/mcp-1c/pulls?q=is%3Apr+author%3AAleChief) |
 | **[Regsorm/code-index-mcp](https://github.com/Regsorm/code-index-mcp)** | `206 ★` | Rust | `#2` contributor · `18` merged PRs (`76` PRs · `111` issues) · [PRs](https://github.com/Regsorm/code-index-mcp/pulls?q=is%3Apr+author%3AAleChief) |
-| **[itrous/bsl-analyzer](https://github.com/itrous/bsl-analyzer)** | `132 ★` | Rust | `103` merged PRs (`108` PRs · `104` issues) · [PRs](https://github.com/itrous/bsl-analyzer/pulls?q=is%3Apr+author%3AAleChief) |
+| **[itrous/bsl-analyzer](https://github.com/itrous/bsl-analyzer)** | `132 ★` | Rust | `#4` contributor · `103` merged PRs (`108` PRs · `104` issues) · [PRs](https://github.com/itrous/bsl-analyzer/pulls?q=is%3Apr+author%3AAleChief) |
 
 ## About Me
 
