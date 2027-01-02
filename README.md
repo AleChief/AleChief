@@ -19,11 +19,11 @@ I am an **MCP Server Researcher** studying how Model Context Protocol servers be
 
 ### Global MCP Projects
 
-Sorted by GitHub stars (**`10k+ ★`** highlighted):
+Sorted by GitHub stars (**`100k+ ★`** and **`10k+ ★`** highlighted):
 
 | Repository | Stars | Stack | Accepted Contributions |
 |---|---|---|---|
-| 🏆 **[microsoft/playwright](https://github.com/microsoft/playwright)** `10k+ ★` | **`104.2k ★`** | TypeScript | `3` merged PRs (`fix(mcp)`) · [PRs](https://github.com/microsoft/playwright/pulls?q=is%3Apr+is%3Amerged+author%3AAleChief) |
+| 👑 **[microsoft/playwright](https://github.com/microsoft/playwright)** `100k+ ★` | **`104.2k ★`** | TypeScript | `3` merged PRs (`fix(mcp)`) · [PRs](https://github.com/microsoft/playwright/pulls?q=is%3Apr+is%3Amerged+author%3AAleChief) |
 | 🏆 **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)** `10k+ ★` | **`50.6k ★`** | C | `1` merged PR (`fix(mcp)` · `12` issues) · [PRs](https://github.com/DeusData/codebase-memory-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AAleChief) |
 | 🏆 **[siyuan-note/siyuan](https://github.com/siyuan-note/siyuan)** `10k+ ★` | **`47.9k ★`** | TypeScript | `3` merged PRs (`10` issues) · [PRs](https://github.com/siyuan-note/siyuan/pulls?q=is%3Apr+is%3Amerged+author%3AAleChief) |
 | **[homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp)** | **`8.7k ★`** | Python | `2` merged PRs (`fix(mcp)`) · [PRs](https://github.com/homeassistant-ai/ha-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AAleChief) |
