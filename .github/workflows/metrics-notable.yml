@@ -1,0 +1,29 @@
+name: Update Notable Contributions Metrics
+
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate Notable Contributions SVG
+        uses: lowlighter/metrics@latest
+        with:
+          filename: assets/metrics-notable.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: AleChief
+          base: ""
+          plugin_notable: yes
+          plugin_notable_from: all
+          plugin_notable_repositories: yes
+          plugin_notable_types: commit
+          plugin_notable_filter: "stars:>5000"
+          config_output: svg
+          committer_branch: main
+          committer_message: "chore: update notable contributions card"
