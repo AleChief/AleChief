@@ -70,7 +70,7 @@ I publish technical articles on [Infostart (RU)](https://infostart.ru/profile/27
 
 <p align="center">
   <a href="https://github.com/AleChief">
-    <img src="https://github-stats-extended.vercel.app/api?username=AleChief&amp;hide_title=true&amp;show_icons=true&amp;theme=dark&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" width="405" align="middle" alt="GitHub Stats AleChief"/>
+    <img src="https://github-stats-extended.vercel.app/api?username=AleChief&amp;hide_title=true&amp;show_icons=true&amp;theme=dark&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&amp;show=reviews" width="405" align="middle" alt="GitHub Stats AleChief"/>
   </a>
   <a href="https://gitranks.com/profile/AleChief">
     <img src="https://gitranks.com/badge/user/AleChief/profile-card.svg?scheme=night" width="405" align="middle" alt="GitRanks AleChief"/>
