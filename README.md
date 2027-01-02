@@ -74,7 +74,7 @@ I publish technical articles on [Infostart (RU)](https://infostart.ru/profile/27
     <img src="https://gitroll.io/api/badges/profiles/v1/uo0AaZyAPYQaaj27Dd4Qa1sotH483?theme=dark" width="405" align="middle" alt="GitRoll Profile AleChief"/>
   </a>
   <a href="https://gitranks.com/profile/AleChief">
-    <img src="https://gitranks.com/badge/user/AleChief/profile-card.svg?scheme=night" width="405" align="middle" alt="GitRanks AleChief"/>
+    <img src="assets/gitranks-elite.png" width="405" align="middle" alt="GitRanks Global Rank Elite 5 — AleChief"/>
   </a>
 </p>
 
