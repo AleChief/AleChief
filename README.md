@@ -80,7 +80,10 @@ I publish technical articles on [Infostart (RU)](https://infostart.ru/profile/27
 
 <p align="center">
   <a href="https://github.com/AleChief">
-    <img src="assets/github-contributor-stats.svg" width="495" align="middle" alt="Open-Source Contributions by Repo Stars (4x S+, S, A+)"/>
+    <img src="assets/github-contributor-stats.svg" width="405" align="middle" alt="Open-Source Contributions by Repo Stars (4x S+, S, A+)"/>
+  </a>
+  <a href="https://github.com/AleChief">
+    <img src="assets/metrics-notable.svg" width="405" align="middle" alt="Notable Open-Source Contributions (>5k stars)"/>
   </a>
 </p>
 
