@@ -16,7 +16,7 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: assets/metrics-notable.svg
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.CLASSIC_PAT }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: AleChief
           base: ""
