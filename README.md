@@ -70,11 +70,17 @@ I publish technical articles on [Infostart (RU)](https://infostart.ru/profile/27
 ## Stats & Project Demos
 
 <p align="center">
-  <a href="https://github.com/AleChief">
-    <img src="https://github-stats-extended.vercel.app/api?username=AleChief&amp;hide_title=true&amp;show_icons=true&amp;theme=dark&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&amp;show=reviews" width="405" align="middle" alt="GitHub Stats AleChief"/>
+  <a href="https://gitroll.io/profile/uo0AaZyAPYQaaj27Dd4Qa1sotH483">
+    <img src="https://gitroll.io/api/badges/profiles/v1/uo0AaZyAPYQaaj27Dd4Qa1sotH483?theme=dark" width="405" align="middle" alt="GitRoll Profile AleChief"/>
   </a>
   <a href="https://gitranks.com/profile/AleChief">
     <img src="https://gitranks.com/badge/user/AleChief/profile-card.svg?scheme=night" width="405" align="middle" alt="GitRanks AleChief"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AleChief">
+    <img src="assets/github-contributor-stats.svg" width="495" align="middle" alt="Open-Source Contributions by Repo Stars (4x S+, S, A+)"/>
   </a>
 </p>
 
