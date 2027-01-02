@@ -15,19 +15,31 @@
 
 ## MCP Server Research & Accepted Contributions
 
-I am an **MCP Server Researcher** studying how Model Context Protocol servers behave in real AI agent workflows — testing tool contracts, silent failure modes, edge cases, performance, and release regressions — and contributing verified fixes upstream (`1,290+` external PRs & issues across GitHub: `553` PRs, `344` merged, `740` issues).
+I am an **MCP Server Researcher** studying how Model Context Protocol servers behave in real AI agent workflows — testing tool contracts, silent failure modes, edge cases, performance, and release regressions — and contributing verified fixes upstream across both global MCP ecosystems and 1C:Enterprise MCP tooling (`1,350+` external PRs & issues across GitHub: `591` PRs, `360` merged, `764` issues).
 
-Repositories where my MCP contributions have been accepted (sorted by GitHub stars; **`10k+ ★`** highlighted):
+### Global MCP Projects
+
+Sorted by GitHub stars (**`10k+ ★`** highlighted):
 
 | Repository | Stars | Stack | Accepted Contributions |
 |---|---|---|---|
-| 🏆 **[microsoft/playwright](https://github.com/microsoft/playwright)** `10k+ ★` | **`104.2k ★`** | TypeScript | `2` merged PRs (`fix(mcp)`) · [PRs](https://github.com/microsoft/playwright/pulls?q=is%3Apr+is%3Amerged+author%3AAleChief) |
-| 🏆 **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)** `10k+ ★` | **`50.5k ★`** | C | `1` merged PR (`fix(mcp)` · `3` issues) · [PRs](https://github.com/DeusData/codebase-memory-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AAleChief) |
-| 🏆 **[siyuan-note/siyuan](https://github.com/siyuan-note/siyuan)** `10k+ ★` | **`47.9k ★`** | TypeScript | `3` merged PRs (`3` issues) · [PRs](https://github.com/siyuan-note/siyuan/pulls?q=is%3Apr+is%3Amerged+author%3AAleChief) |
-| **[DitriXNew/EDT-MCP](https://github.com/DitriXNew/EDT-MCP)** | `380 ★` | Java | `#3` contributor · `63` merged PRs (`72` PRs · `131` issues) · [PRs](https://github.com/DitriXNew/EDT-MCP/pulls?q=is%3Apr+author%3AAleChief) |
-| **[feenlace/mcp-1c](https://github.com/feenlace/mcp-1c)** | `291 ★` | Go | `#2` contributor · `53` merged PRs (`55` PRs · `63` issues) · [PRs](https://github.com/feenlace/mcp-1c/pulls?q=is%3Apr+author%3AAleChief) |
+| 🏆 **[microsoft/playwright](https://github.com/microsoft/playwright)** `10k+ ★` | **`104.2k ★`** | TypeScript | `3` merged PRs (`fix(mcp)`) · [PRs](https://github.com/microsoft/playwright/pulls?q=is%3Apr+is%3Amerged+author%3AAleChief) |
+| 🏆 **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)** `10k+ ★` | **`50.6k ★`** | C | `1` merged PR (`fix(mcp)` · `12` issues) · [PRs](https://github.com/DeusData/codebase-memory-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AAleChief) |
+| 🏆 **[siyuan-note/siyuan](https://github.com/siyuan-note/siyuan)** `10k+ ★` | **`47.9k ★`** | TypeScript | `3` merged PRs (`10` issues) · [PRs](https://github.com/siyuan-note/siyuan/pulls?q=is%3Apr+is%3Amerged+author%3AAleChief) |
+| **[homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp)** | **`8.7k ★`** | Python | `2` merged PRs (`fix(mcp)`) · [PRs](https://github.com/homeassistant-ai/ha-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AAleChief) |
+
+### 1C:Enterprise MCP Ecosystem
+
+Sorted by GitHub stars:
+
+| Repository | Stars | Stack | Accepted Contributions |
+|---|---|---|---|
+| **[vladimir-kharin/1c_mcp](https://github.com/vladimir-kharin/1c_mcp)** | `630 ★` | 1C / Python | `9` merged PRs (`10` PRs · `13` issues) · [PRs](https://github.com/vladimir-kharin/1c_mcp/pulls?q=is%3Apr+author%3AAleChief) |
+| **[DitriXNew/EDT-MCP](https://github.com/DitriXNew/EDT-MCP)** | `380 ★` | Java | `#3` contributor · `65` merged PRs (`72` PRs · `135` issues) · [PRs](https://github.com/DitriXNew/EDT-MCP/pulls?q=is%3Apr+author%3AAleChief) |
+| **[IngvarConsulting/unica](https://github.com/IngvarConsulting/unica)** | `312 ★` | Rust | `9` merged PRs (`19` PRs · `49` issues) · [PRs](https://github.com/IngvarConsulting/unica/pulls?q=is%3Apr+author%3AAleChief) |
+| **[feenlace/mcp-1c](https://github.com/feenlace/mcp-1c)** | `292 ★` | Go | `#2` contributor · `53` merged PRs (`56` PRs · `63` issues) · [PRs](https://github.com/feenlace/mcp-1c/pulls?q=is%3Apr+author%3AAleChief) |
 | **[Regsorm/code-index-mcp](https://github.com/Regsorm/code-index-mcp)** | `206 ★` | Rust | `#2` contributor · `18` merged PRs (`76` PRs · `111` issues) · [PRs](https://github.com/Regsorm/code-index-mcp/pulls?q=is%3Apr+author%3AAleChief) |
-| **[itrous/bsl-analyzer](https://github.com/itrous/bsl-analyzer)** | `132 ★` | Rust | `103` merged PRs (`106` PRs · `104` issues) · [PRs](https://github.com/itrous/bsl-analyzer/pulls?q=is%3Apr+author%3AAleChief) |
+| **[itrous/bsl-analyzer](https://github.com/itrous/bsl-analyzer)** | `132 ★` | Rust | `103` merged PRs (`108` PRs · `104` issues) · [PRs](https://github.com/itrous/bsl-analyzer/pulls?q=is%3Apr+author%3AAleChief) |
 
 ## About Me
 
