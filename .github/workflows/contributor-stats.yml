@@ -27,7 +27,7 @@ jobs:
           order-by: "stars"
           limit: "6"
           theme: "dark"
-          custom-title: "Open-Source Contributions (by Repo Stars)"
+          custom-title: "Contributions to Large Open-Source Projects"
 
       - name: Commit and push if changed
         run: |
